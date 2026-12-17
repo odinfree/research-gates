@@ -1,0 +1,14 @@
+Licensing by material
+
+The Markdown documents in this repository (README.md, WORKFLOW.md, DIGEST.md
+and every SKILL.md) are distributed under Creative Commons Attribution 4.0
+International (CC BY 4.0). See LICENSES/CC-BY-4.0.txt and
+https://creativecommons.org/licenses/by/4.0/.
+
+The Python code (verify.py and everything under tools/) is distributed under
+the MIT License. See LICENSES/MIT.txt.
+
+The method described here was distilled from the public writing of Kaiyi
+Zhang (https://github.com/kzoacn/math, https://www.kaiyizhang.com), whose
+preprints and notes are CC BY 4.0 and whose code is MIT. None of his
+mathematics is claimed or redistributed here.
