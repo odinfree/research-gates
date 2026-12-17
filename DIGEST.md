@@ -188,7 +188,7 @@ exponent-changing explicitly.
 - The article's statements about labs' unpublished attacks and about the 5 Dec joint statement.
 - Anything the subagents did, since their conversations are omitted from the transcripts.
 
-## Appendix: material merged from the two other digests of the same sources (16 Dec 2026)
+## Appendix: further observations from the same sources (16 Dec 2026)
 
 Two other sessions digested the same article and transcripts on the same day (`reports/kaiyizhang-digest-20261216/`
 and the `kaiyi-pilot-lab` README, both retired by the merge). Everything they found that this digest did not already
@@ -206,7 +206,7 @@ modified number field sieve, a Frobenius extension lift, a short-interval produc
 number-field lattice and a binomial smallest-prime criterion, before the lattice Gaussian sums at +01:40, sixteen
 minutes after subagents were allowed.
 
-**Specific controls the other digests singled out [checked at the cited times].** 03 +02:47:44: carry-separation
+**Specific controls worth singling out [checked at the cited times].** 03 +02:47:44: carry-separation
 parameter set to 1 gives 2,022 collisions against 0 of 23,350. 03 +04:11:55: 24 targets outside the subgroup all
 rejected. 02 +02:44:26 and +05:02:20: one table entry flipped is rejected; a random per-input multiplier leaves the
 answer unchanged. 01 +04:31:07: at p = 7 the 640-bit interval refused to round; 16 of 869 integrals needed 1,280
