@@ -190,9 +190,8 @@ exponent-changing explicitly.
 
 ## Appendix: further observations from the same sources (16 Dec 2026)
 
-Two other sessions digested the same article and transcripts on the same day (`reports/kaiyizhang-digest-20261216/`
-and the `kaiyi-pilot-lab` README, both retired by the merge). Everything they found that this digest did not already
-state is recorded here, checked against the downloaded sources where marked.
+Observations from a second and third reading of the same article and transcripts on the same day. Everything
+not already stated above is recorded here, checked against the downloaded sources where marked.
 
 **Session statistics [checked against the downloaded transcripts].** Transcript 01: about 20 h 53 min of session
 clock through the polynomial-space v2.2 and submission, 18 user turns (goal messages, pauses and decisions counted);
